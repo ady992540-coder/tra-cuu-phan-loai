@@ -1,0 +1,1716 @@
+{
+  "phien_ban": 30,
+  "ngay_cap_nhat": "17/12/2026",
+  "he_phan_loai": "Thập phân nhiều cấp: 1 → 1.1 → 1.1.1…; mỗi cấp tối đa 10 nhóm con.",
+  "nguon": "Google Sheet Checklist Tiến Độ Công Việc R001–R192",
+  "ghi_chu": "12 nhóm cấp 1, 59 nhóm lá, tối đa 3 cấp, tổng 225 nhiệm vụ.",
+  "nhom": [
+    {
+      "so": "1",
+      "ma_cu": "HT",
+      "ten": "Hệ thống checklist & chỉ mục",
+      "tu_khoa": [
+        "checklist",
+        "tiến độ",
+        "tiếng Việt",
+        "màu",
+        "ô trống",
+        "chỉ mục"
+      ],
+      "file_chinh": [
+        "checklist_manager.py",
+        "kiem_tra_tieng_viet.py",
+        "tieng_viet.py",
+        "tao_checklist_bo_phan.py",
+        "nang_cap_checklist_dinh_ky.py",
+        "sua_dau_checklist.py",
+        "CHUC_NANG_INDEX.md"
+      ],
+      "tong_nhiem_vu": 26,
+      "con": [
+        {
+          "so": "1.1",
+          "ten": "Checklist chính & cấu trúc cột",
+          "nhiem_vu": [
+            {
+              "run": "R001",
+              "ten": "Thiết lập hệ thống checklist tự động"
+            },
+            {
+              "run": "R002",
+              "ten": "Chia sẻ checklist cho toàn bộ Gmail"
+            },
+            {
+              "run": "R005",
+              "ten": "Thêm cột bảng quy trình công nghệ may vào Checklist"
+            },
+            {
+              "run": "R006",
+              "ten": "Điền cột quy trình may cho các hạng mục còn trống"
+            },
+            {
+              "run": "R007",
+              "ten": "Thêm quy ước tra cứu và 3 cột mới (Phút, Số lượng, ...)"
+            },
+            {
+              "run": "R008",
+              "ten": "Sắp xếp cột, điền link tham khảo và tô màu bậc thợ"
+            },
+            {
+              "run": "R010",
+              "ten": "Điền số lượng thực tế, màu đặc điểm và tổng phút"
+            }
+          ]
+        },
+        {
+          "so": "1.2",
+          "ten": "Màu sắc & kiểm tra dữ liệu",
+          "nhiem_vu": [
+            {
+              "run": "R003",
+              "ten": "Thêm quy tắc 7 màu sắc"
+            },
+            {
+              "run": "R033",
+              "ten": "Cải tiến tô màu 50 màu cho từng nhiệm vụ"
+            },
+            {
+              "run": "R034",
+              "ten": "Kiểm tra ô trống Google Sheet checklist"
+            }
+          ]
+        },
+        {
+          "so": "1.3",
+          "ten": "Checklist định kỳ ngày/tuần/tháng",
+          "nhiem_vu": [
+            {
+              "run": "R036",
+              "ten": "Thêm checklist hàng ngày, hàng tuần, hàng tháng"
+            },
+            {
+              "run": "R037",
+              "ten": "Nâng cấp checklist định kỳ theo từng ngày và kế hoạch"
+            },
+            {
+              "run": "R038",
+              "ten": "Tạo checklist ngày, tuần, tháng cho 9 bộ phận"
+            }
+          ]
+        },
+        {
+          "so": "1.4",
+          "ten": "Link kết quả & tiến độ",
+          "nhiem_vu": [
+            {
+              "run": "R045",
+              "ten": "Bổ sung link kết quả cho toàn bộ Run trong Checklist"
+            }
+          ]
+        },
+        {
+          "so": "1.5",
+          "ten": "Chuẩn hóa tiếng Việt & tiện ích dùng lại",
+          "nhiem_vu": [
+            {
+              "run": "R056",
+              "ten": "Chuẩn hóa tiếng Việt có dấu toàn bộ Google Sheet"
+            },
+            {
+              "run": "R132",
+              "ten": "Tạo skill báo cáo bảng đẹp dùng lại"
+            }
+          ]
+        },
+        {
+          "so": "1.6",
+          "ten": "Xử lý lỗi công cụ AI/Zed",
+          "nhiem_vu": [
+            {
+              "run": "R191",
+              "ten": "Xử lý lỗi vượt giới hạn token DeepSeek trong Zed"
+            },
+            {
+              "run": "R201",
+              "ten": "Phòng ngừa lỗi vượt giới hạn token khi dùng agent"
+            },
+            {
+              "run": "R202",
+              "ten": "Kiểm chứng tác dụng của việc mở luồng chat mới với token"
+            },
+            {
+              "run": "R203",
+              "ten": "Làm rõ mức độ tự động của quy tắc 7 và xử lý @file lớn"
+            }
+          ]
+        },
+        {
+          "so": "1.7",
+          "ten": "Chỉ mục chức năng",
+          "nhiem_vu": [
+            {
+              "run": "R192",
+              "ten": "Phân loại chức năng để agent tìm đúng script"
+            },
+            {
+              "run": "R193",
+              "ten": "Tách 12 nhóm chức năng thành nhóm con nhỏ hơn"
+            },
+            {
+              "run": "R196",
+              "ten": "Chuyển chỉ mục sang hệ phân loại thập phân và tách nhóm quá lớn"
+            },
+            {
+              "run": "R198",
+              "ten": "Bổ sung cách cập nhật chỉ mục chức năng"
+            },
+            {
+              "run": "R229",
+              "ten": "Tạo bộ 10 từ khóa tra cứu nhanh tránh đọc lịch sử chat"
+            }
+          ]
+        },
+        {
+          "so": "1.8",
+          "ten": "Quy tắc ứng xử & trình bày của agent",
+          "nhiem_vu": [
+            {
+              "run": "R204",
+              "ten": "Bổ sung quy tắc vẽ sơ đồ 7 màu cho mã code và đọc toàn bộ file đính kèm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "2",
+      "ma_cu": "BC",
+      "ten": "Báo cáo, Google Sheet, Drive, Dashboard",
+      "tu_khoa": [
+        "báo cáo",
+        "tổng hợp",
+        "dashboard",
+        "biểu đồ",
+        "Google Sheet",
+        "Drive",
+        "chia sẻ quyền"
+      ],
+      "file_chinh": [
+        "sheet_reports.py",
+        "overview_reports.py",
+        "drive_manager.py",
+        "drive_reports.py",
+        "ceo_cockpit.py",
+        "telegram_cockpit.py",
+        "web_bao_cao.py",
+        "dashboard_tong_hop.py"
+      ],
+      "tong_nhiem_vu": 12,
+      "con": [
+        {
+          "so": "2.1",
+          "ten": "Báo cáo & chuyển Excel sang Google Sheet",
+          "nhiem_vu": [
+            {
+              "run": "R016",
+              "ten": "Đưa toàn bộ báo cáo lên Google Drive + chia sẻ 16 Gmail"
+            },
+            {
+              "run": "R020",
+              "ten": "Chuyển toàn bộ báo cáo từ Excel local sang Google Sheet"
+            },
+            {
+              "run": "R022",
+              "ten": "Tạo trang tổng quan báo cáo và bỏ phụ thuộc Excel"
+            },
+            {
+              "run": "R023",
+              "ten": "Chia sẻ quyền EDIT cho tất cả báo cáo với toàn bộ Gmail"
+            },
+            {
+              "run": "R027",
+              "ten": "Đưa báo cáo phân tích Delta lên Drive"
+            },
+            {
+              "run": "R208",
+              "ten": "Xử lý token OAuth bị thu hồi: ưu tiên Service Account khi xuất báo cáo"
+            }
+          ]
+        },
+        {
+          "so": "2.2",
+          "ten": "Dashboard & báo cáo tổng hợp",
+          "nhiem_vu": [
+            {
+              "run": "R018",
+              "ten": "Tạo dashboard tổng hợp 1 file thay 46 báo cáo rời"
+            },
+            {
+              "run": "R025",
+              "ten": "Xuất danh sách 16 kênh vào Dashboard_Tong_Hop"
+            },
+            {
+              "run": "R177",
+              "ten": "Áp dụng phong cách dashboard CEO Cockpit vào toàn bộ báo cáo"
+            },
+            {
+              "run": "R180",
+              "ten": "Đưa CEO Cockpit lên web chạy 24/24 trong 1 tháng"
+            },
+            {
+              "run": "R210",
+              "ten": "Báo cáo mức độ sử dụng token bằng dashboard động và bảng so sánh"
+            }
+          ]
+        },
+        {
+          "so": "2.3",
+          "ten": "Trang web báo cáo 24/7",
+          "nhiem_vu": [
+            {
+              "run": "R094",
+              "ten": "Dựng trang web báo cáo 24/7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "3",
+      "ma_cu": "GG",
+      "ten": "Google, Gmail, YouTube, Chrome profile",
+      "tu_khoa": [
+        "Gmail",
+        "YouTube",
+        "Drive",
+        "profile Chrome",
+        "16 tài khoản",
+        "Google Cloud",
+        "API key"
+      ],
+      "file_chinh": [
+        "google_accounts.py",
+        "check_youtube_login.py",
+        "thong_ke_profile_chrome.py",
+        "dien_link_profile.py",
+        "google_drive_explorer.py",
+        "check_deepseek_gmail.py"
+      ],
+      "tong_nhiem_vu": 12,
+      "con": [
+        {
+          "so": "3.1",
+          "ten": "Gmail, quyền Writer, tài khoản Google",
+          "nhiem_vu": [
+            {
+              "run": "R017",
+              "ten": "Nâng quyền Writer 16 Gmail và kiểm tra DeepSeek platform"
+            },
+            {
+              "run": "R059",
+              "ten": "Lưu thông tin tài khoản X của Gmail ady992540"
+            },
+            {
+              "run": "R118",
+              "ten": "Thêm sheet tổng hợp Gmail và mật khẩu"
+            },
+            {
+              "run": "R138",
+              "ten": "Kiểm tra 16 tài khoản Google dùng Google Cloud"
+            },
+            {
+              "run": "R211",
+              "ten": "Báo cáo token Google Drive bị thu hồi bằng dashboard và bảng so sánh"
+            },
+            {
+              "run": "R212",
+              "ten": "Tạo file .bat đăng nhập lại token Google tự động 3 bước"
+            }
+          ]
+        },
+        {
+          "so": "3.2",
+          "ten": "YouTube login",
+          "nhiem_vu": [
+            {
+              "run": "R019",
+              "ten": "Kiểm tra Gmail nào đăng nhập YouTube được"
+            },
+            {
+              "run": "R021",
+              "ten": "Xác nhận đăng nhập YouTube cho 3 kênh bị gỡ"
+            },
+            {
+              "run": "R024",
+              "ten": "Cấp quyền YouTube cho 13 Gmail còn lại"
+            }
+          ]
+        },
+        {
+          "so": "3.3",
+          "ten": "Chrome profile & mật khẩu",
+          "nhiem_vu": [
+            {
+              "run": "R117",
+              "ten": "Lập báo cáo toàn bộ profile Chrome"
+            },
+            {
+              "run": "R119",
+              "ten": "Thêm 2 cột Tên Chrome Profile và Link Chrome Profile"
+            }
+          ]
+        },
+        {
+          "so": "3.4",
+          "ten": "Google Drive",
+          "nhiem_vu": [
+            {
+              "run": "R066",
+              "ten": "Di chuyển thư mục Drive 7,62 GB sang Gmail còn trống"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "4",
+      "ma_cu": "TG",
+      "ten": "Telegram & bot ca làm việc",
+      "tu_khoa": [
+        "Telegram",
+        "session",
+        "bot",
+        "tin nhắn",
+        "kênh",
+        "username",
+        "ca 24/7"
+      ],
+      "file_chinh": [
+        "telegram_session.py",
+        "telegram_bot_send.py",
+        "telegram_ca_bot.py",
+        "telegram_control.py",
+        "telegram_cockpit.py",
+        "check_telegram_alive.py",
+        "trich_xuat_tin_nhan_telegram.py"
+      ],
+      "tong_nhiem_vu": 28,
+      "con": [
+        {
+          "so": "4.1",
+          "ten": "Session & đăng nhập Telegram",
+          "nhiem_vu": [
+            {
+              "run": "R011",
+              "ten": "Đăng nhập 30+ Telegram và tránh gắn cờ"
+            },
+            {
+              "run": "R012",
+              "ten": "Quản lý session Telegram + báo cáo trạng thái tài khoản"
+            }
+          ]
+        },
+        {
+          "so": "4.2",
+          "ten": "Bot gửi tin & bot ca làm việc",
+          "nhiem_vu": [
+            {
+              "run": "R040",
+              "ten": "Tích hợp Telegram Report Bot vào quy trình"
+            },
+            {
+              "run": "R041",
+              "ten": "Cập nhật hệ thống dữ liệu thật của bot vào quy trình"
+            },
+            {
+              "run": "R049",
+              "ten": "Tạo script Telegram Bot API gửi tin có kiểm soát đồng ý"
+            },
+            {
+              "run": "R084",
+              "ten": "Bot tra cứu và cập nhật ca làm việc 24/7"
+            },
+            {
+              "run": "R088",
+              "ten": "Thêm ảnh nhân viên vào bot ca làm việc"
+            },
+            {
+              "run": "R214",
+              "ten": "Mở toàn bộ chức năng web báo cáo trên bot Telegram"
+            },
+            {
+              "run": "R215",
+              "ten": "Luồng vào bot: chọn ngôn ngữ, album ảnh nhân viên lên ca, lọc địa điểm"
+            },
+            {
+              "run": "R216",
+              "ten": "Dịch toàn bộ nhãn trạng thái trong bot theo ngôn ngữ đã chọn"
+            },
+            {
+              "run": "R219",
+              "ten": "Xuất bảng kế hoạch 20 bot Telegram 4 ngôn ngữ lên Google Sheet"
+            },
+            {
+              "run": "R220",
+              "ten": "Chế độ multi-bot chạy 20 token Telegram"
+            },
+            {
+              "run": "R223",
+              "ten": "Tạo bot Telegram nhân viên tự cập nhật quy trình đón khách đến đi khách"
+            }
+          ]
+        },
+        {
+          "so": "4.3",
+          "ten": "Đọc, trích xuất tin nhắn & trả lời",
+          "nhiem_vu": [
+            {
+              "run": "R062",
+              "ten": "Trích xuất tin nhắn Telegram @xiuche_gaigoi2025"
+            },
+            {
+              "run": "R076",
+              "ten": "Kiểm tra tin nhắn Harii0109 và xử lý công tác liên quan"
+            },
+            {
+              "run": "R079",
+              "ten": "Kiểm tra tin nhắn prttykira và trả lời"
+            },
+            {
+              "run": "R122",
+              "ten": "Tìm username cập nhật tin nhắn Telegram 2322"
+            },
+            {
+              "run": "R188",
+              "ten": "Sửa lỗi hiển thị tin 2423 kênh manila_05"
+            },
+            {
+              "run": "R225",
+              "ten": "Quy trình đọc và điều tra tin nhắn khách hàng CSKH"
+            }
+          ]
+        },
+        {
+          "so": "4.4",
+          "ten": "Kênh Telegram & ảnh",
+          "nhiem_vu": [
+            {
+              "run": "R096",
+              "ten": "Phân tích kênh Telegram mimidichoho"
+            },
+            {
+              "run": "R109",
+              "ten": "Thống kê link ảnh kênh Telegram"
+            },
+            {
+              "run": "R110",
+              "ten": "Cập nhật link ảnh 640/105 và thư viện ảnh Telegram"
+            },
+            {
+              "run": "R113",
+              "ten": "Bổ sung ảnh từ kênh Telegram thứ hai cho mã chưa có"
+            },
+            {
+              "run": "R124",
+              "ten": "Tìm link ảnh nhân viên 435 từ kênh Telegram"
+            },
+            {
+              "run": "R184",
+              "ten": "Tạo link ảnh QR GCash công khai"
+            }
+          ]
+        },
+        {
+          "so": "4.5",
+          "ten": "Quản lý username/tài khoản Telegram",
+          "nhiem_vu": [
+            {
+              "run": "R127",
+              "ten": "Cập nhật username nhân viên 291 và 435 trong tab Nhân sự"
+            },
+            {
+              "run": "R128",
+              "ten": "Lưu 2 username dự phòng cho mã 291 và mã 435"
+            }
+          ]
+        },
+        {
+          "so": "4.6",
+          "ten": "Dashboard Telegram Cockpit",
+          "nhiem_vu": [
+            {
+              "run": "R189",
+              "ten": "Tạo báo cáo động Telegram Cockpit cho toàn bộ tài khoản"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "5",
+      "ma_cu": "NS",
+      "ten": "Nhân sự, nhân viên, ca, form, khách",
+      "tu_khoa": [
+        "nhân viên",
+        "mã 806",
+        "lên ca",
+        "đi khách",
+        "form",
+        "SERVICE LIST",
+        "available",
+        "nhắc nhân viên",
+        "tra cứu khách"
+      ],
+      "file_chinh": [
+        "bao_cao_nhan_vien_806.py",
+        "bao_cao_len_ca_nhan_vien.py",
+        "bao_cao_len_ca_tat_ca.py",
+        "bao_cao_di_khach_nhan_vien.py",
+        "kiem_tra_form_chua_dien.py",
+        "_tra_cuu_nhan_vien.py",
+        "tra_cuu_khach_dat_dao.py",
+        "kiem_tra_sdt_bao_cao.py",
+        "du_lieu_len_ca.py",
+        "nhac_nhan_vien_cap_nhat_available.py"
+      ],
+      "tong_nhiem_vu": 53,
+      "con": [
+        {
+          "so": "5.1",
+          "ten": "Báo cáo nhân viên theo mã (806, 389, 412…)",
+          "tong_nhiem_vu": 11,
+          "con": [
+            {
+              "so": "5.1.1",
+              "ten": "Báo cáo chi tiết theo mã",
+              "nhiem_vu": [
+                {
+                  "run": "R089",
+                  "ten": "Báo cáo nhân viên mã 806"
+                },
+                {
+                  "run": "R090",
+                  "ten": "Kiểm tra chi tiết dịch vụ nhân viên 806"
+                },
+                {
+                  "run": "R091",
+                  "ten": "Gộp báo cáo nhân viên 806 thành 1 trang"
+                },
+                {
+                  "run": "R092",
+                  "ten": "Dịch báo cáo 806 sang Trung Hàn Anh"
+                },
+                {
+                  "run": "R095",
+                  "ten": "Sửa lỗi trang báo cáo mã 389"
+                }
+              ]
+            },
+            {
+              "so": "5.1.2",
+              "ten": "Cập nhật thông tin nhân viên vào tab Nhân viên",
+              "nhiem_vu": [
+                {
+                  "run": "R187",
+                  "ten": "Cập nhật thông tin nhân viên 412 (link ảnh, username)"
+                },
+                {
+                  "run": "R195",
+                  "ten": "Cập nhật nhân viên 807 @Ann_222222 vào tab Nhân viên"
+                },
+                {
+                  "run": "R197",
+                  "ten": "Thêm 806 @Jane_sexyy vào tab Nhân viên và gửi thông báo lên ca cho 806, 807"
+                },
+                {
+                  "run": "R199",
+                  "ten": "Cập nhật link ảnh cho nhân viên 806 và 807"
+                },
+                {
+                  "run": "R221",
+                  "ten": "Cập nhật thông tin nhân viên 701 @Ashleyy_5 từ form vào các bộ phận liên quan"
+                },
+                {
+                  "run": "R227",
+                  "ten": "Cập nhật thông tin và ảnh nhân viên 808 @zarakim223"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "so": "5.2",
+          "ten": "Lên ca / đóng ca",
+          "nhiem_vu": [
+            {
+              "run": "R077",
+              "ten": "Đóng ca nhân viên 440 và xử lý commission"
+            },
+            {
+              "run": "R080",
+              "ten": "Cập nhật báo cáo lên ca nhân viên 190 và gửi Telegram"
+            },
+            {
+              "run": "R082",
+              "ten": "Gửi báo cáo lên ca cho tất cả nhân viên"
+            },
+            {
+              "run": "R228",
+              "ten": "Gửi tin nhắn yêu cầu nhân viên 808 cập nhật bot lên ca"
+            }
+          ]
+        },
+        {
+          "so": "5.3",
+          "ten": "Đi khách & giờ vào giờ ra",
+          "nhiem_vu": [
+            {
+              "run": "R048",
+              "ten": "Báo cáo đi khách 9 mã NV"
+            },
+            {
+              "run": "R063",
+              "ten": "Cập nhật remit và đi khách cho KTV 805 từ Telegram"
+            },
+            {
+              "run": "R064",
+              "ten": "Báo Telegram bé 440 đang đi qua khách"
+            },
+            {
+              "run": "R067",
+              "ten": "Thống kê giờ vào giờ ra 3 khách và 3 nhân viên"
+            },
+            {
+              "run": "R068",
+              "ten": "Tạo 3 bản báo cáo giờ vào giờ ra tách thông tin"
+            },
+            {
+              "run": "R222",
+              "ten": "Thiết lập quy trình checklist đón khách đến đi khách cho nhân viên 802 @Harii0109"
+            },
+            {
+              "run": "R226",
+              "ten": "Đưa trang web tiến trình đi khách lên Render công khai cho mọi người xem"
+            }
+          ]
+        },
+        {
+          "so": "5.4",
+          "ten": "Phiếu dịch vụ / PDF",
+          "nhiem_vu": [
+            {
+              "run": "R069",
+              "ten": "Thiết kế phiếu dịch vụ chuyên nghiệp 3 khách"
+            },
+            {
+              "run": "R070",
+              "ten": "Bổ sung username và xuất PDF 3 phiếu dịch vụ"
+            }
+          ]
+        },
+        {
+          "so": "5.5",
+          "ten": "Tra cứu nhân viên, KTV, SĐT, Telegram",
+          "nhiem_vu": [
+            {
+              "run": "R050",
+              "ten": "Tra cứu KTV: Mã KTV → SĐT → Telegram"
+            },
+            {
+              "run": "R051",
+              "ten": "Kiểm tra SĐT báo cáo có Telegram không"
+            },
+            {
+              "run": "R052",
+              "ten": "Bổ sung username, link Telegram và ghi ngược HR"
+            },
+            {
+              "run": "R053",
+              "ten": "Điền thông tin đi khách vào Kiem_Tra_SDT cột L-T"
+            },
+            {
+              "run": "R071",
+              "ten": "Cập nhật link Telegram cho nhân viên 440 trong tab"
+            }
+          ]
+        },
+        {
+          "so": "5.6",
+          "ten": "Tra cứu khách",
+          "nhiem_vu": [
+            {
+              "run": "R086",
+              "ten": "Tra cứu khách @sobin0909 đã từng đặt đào chưa"
+            },
+            {
+              "run": "R087",
+              "ten": "Nâng cấp tra cứu khách tự động và thêm cột Khách"
+            }
+          ]
+        },
+        {
+          "so": "5.7",
+          "ten": "Form SERVICE LIST & nhắc điền form",
+          "nhiem_vu": [
+            {
+              "run": "R100",
+              "ten": "Kiểm tra nhân viên chưa điền form và gửi form"
+            },
+            {
+              "run": "R102",
+              "ten": "Kiểm tra mã 801-806 đã điền form chưa"
+            },
+            {
+              "run": "R143",
+              "ten": "Làm sạch cột AS trong SERVICE LIST"
+            },
+            {
+              "run": "R147",
+              "ten": "Kiểm tra nhân viên 631 và 633 cập nhật theo hướng dẫn"
+            },
+            {
+              "run": "R148",
+              "ten": "Kiểm tra nhân viên 631 và 633 đã điền form SERVICE LIST"
+            }
+          ]
+        },
+        {
+          "so": "5.8",
+          "ten": "Web báo cáo, trang Available, bộ lọc",
+          "tong_nhiem_vu": 14,
+          "con": [
+            {
+              "so": "5.8.1",
+              "ten": "Trang chủ & danh sách nhân viên",
+              "nhiem_vu": [
+                {
+                  "run": "R101",
+                  "ten": "Thêm trang chủ danh sách nhân viên"
+                },
+                {
+                  "run": "R103",
+                  "ten": "Thêm trang chủ có ảnh Telegram"
+                },
+                {
+                  "run": "R106",
+                  "ten": "Thêm ảnh đại diện cho mỗi mã nhân viên"
+                },
+                {
+                  "run": "R200",
+                  "ten": "Kiểm tra hiển thị ảnh 806 và 807 trên web và bot"
+                }
+              ]
+            },
+            {
+              "so": "5.8.2",
+              "ten": "Trang Available & bộ lọc địa điểm/ngày",
+              "nhiem_vu": [
+                {
+                  "run": "R105",
+                  "ten": "Thêm trang Available lọc theo ngày"
+                },
+                {
+                  "run": "R135",
+                  "ten": "Lọc theo địa điểm trên trang Available"
+                },
+                {
+                  "run": "R137",
+                  "ten": "Lọc theo địa điểm trên mọi trang và đưa lên Render"
+                },
+                {
+                  "run": "R142",
+                  "ten": "Giữ lọc địa điểm và thêm biểu đồ ngày Available"
+                }
+              ]
+            },
+            {
+              "so": "5.8.3",
+              "ten": "Trang báo cáo, bộ lọc thời gian/ngôn ngữ, tính năng xem",
+              "nhiem_vu": [
+                {
+                  "run": "R104",
+                  "ten": "Ẩn liên hệ CSKH và thêm bảng báo giá"
+                },
+                {
+                  "run": "R107",
+                  "ten": "Triển khai 7 tính năng MVP web báo cáo"
+                },
+                {
+                  "run": "R108",
+                  "ten": "Kiểm tra ảnh mã 640 và đổi bảng màu eqvn"
+                },
+                {
+                  "run": "R140",
+                  "ten": "Bộ lọc thời gian và nút đổi ngôn ngữ toàn trang"
+                },
+                {
+                  "run": "R145",
+                  "ten": "Thêm nút trước sau, lưu xem sau và thả cảm xúc"
+                },
+                {
+                  "run": "R146",
+                  "ten": "Thêm thanh quay lại, lưu trang và bộ sưu tập"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "so": "5.9",
+          "ten": "Nhắc nhở & kiểm tra khác",
+          "nhiem_vu": [
+            {
+              "run": "R065",
+              "ten": "Báo nhân viên kiểm tra tình trạng phòng 23"
+            },
+            {
+              "run": "R072",
+              "ten": "Yêu cầu nhân viên 440 cập nhật bot và kiểm tra deposit"
+            },
+            {
+              "run": "R144",
+              "ten": "Cập nhật kết luận niềng răng và gọn phần tổng hợp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "6",
+      "ma_cu": "TC",
+      "ten": "Tài chính, DeepSeek, JAP, USDT",
+      "tu_khoa": [
+        "chi phí DeepSeek",
+        "API key",
+        "hóa đơn",
+        "JAP",
+        "tăng like",
+        "nạp USD",
+        "USDT",
+        "GCash",
+        "commission",
+        "kế toán",
+        "đối soát"
+      ],
+      "file_chinh": [
+        "bao_cao_chi_phi_deepseek.py",
+        "bao_cao_ke_toan_kiem_tra.py",
+        "bao_cao_giao_dich_usdt.py",
+        "bao_cao_doi_mau_kinh_doanh.py",
+        "jap_api.py",
+        "check_deepseek_gmail.py"
+      ],
+      "tong_nhiem_vu": 20,
+      "con": [
+        {
+          "so": "6.1",
+          "ten": "DeepSeek",
+          "tong_nhiem_vu": 8,
+          "con": [
+            {
+              "so": "6.1.1",
+              "ten": "Tài khoản & hóa đơn DeepSeek",
+              "nhiem_vu": [
+                {
+                  "run": "R013",
+                  "ten": "Kiểm tra Gmail đăng ký DeepSeek và mua API key"
+                },
+                {
+                  "run": "R014",
+                  "ten": "Kiểm tra Gmail honglaumong có hóa đơn DeepSeek"
+                },
+                {
+                  "run": "R015",
+                  "ten": "Quét 16 Gmail DeepSeek và xuất Google Sheet"
+                }
+              ]
+            },
+            {
+              "so": "6.1.2",
+              "ten": "Báo cáo chi phí DeepSeek",
+              "nhiem_vu": [
+                {
+                  "run": "R081",
+                  "ten": "Báo cáo chi phí API DeepSeek tháng 12/2026"
+                },
+                {
+                  "run": "R121",
+                  "ten": "Tạo website biểu đồ chi phí DeepSeek theo ngày"
+                },
+                {
+                  "run": "R123",
+                  "ten": "Làm bảng báo cáo mỗi ngày xài bao nhiêu tiền DeepSeek"
+                },
+                {
+                  "run": "R126",
+                  "ten": "Sửa báo cáo chi phí DeepSeek từ ngày 1 đến ngày 15"
+                },
+                {
+                  "run": "R131",
+                  "ten": "Tự động hóa báo cáo DeepSeek, giao diện neon EQVN"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "so": "6.2",
+          "ten": "JAP / tăng like / nạp tiền",
+          "nhiem_vu": [
+            {
+              "run": "R073",
+              "ten": "Kiểm tra Gmail đăng ký và mua công cụ tăng like"
+            },
+            {
+              "run": "R074",
+              "ten": "Lấy API key JustAnotherPanel cho Gmail fvhbhfg736"
+            },
+            {
+              "run": "R075",
+              "ten": "Nạp 5 USD vào JustAnotherPanel cho Gmail fvhbhfg736"
+            },
+            {
+              "run": "R083",
+              "ten": "Nạp 10 USD vào JustAnotherPanel bằng USDT TRC-20"
+            },
+            {
+              "run": "R098",
+              "ten": "Kiểm tra lịch sử tăng Telegram JAP (tài khoản 736)"
+            },
+            {
+              "run": "R099",
+              "ten": "Phân tích hiệu quả/chi phí dịch vụ JAP (tài khoản 736)"
+            }
+          ]
+        },
+        {
+          "so": "6.3",
+          "ten": "Kế toán, đối soát, commission, GCash",
+          "nhiem_vu": [
+            {
+              "run": "R044",
+              "ten": "Tạo bảng đối soát tài chính và Dashboard CEO Team"
+            },
+            {
+              "run": "R046",
+              "ten": "Phân tích tab KẾ TOÁN KIỂM TRA và lập báo cáo"
+            },
+            {
+              "run": "R047",
+              "ten": "Thêm bộ lọc tháng/khoảng ngày cho Báo cáo Kế toán"
+            },
+            {
+              "run": "R078",
+              "ten": "Xử lý QR GCash của 440 và chốt commission"
+            },
+            {
+              "run": "R093",
+              "ten": "Xác minh GCash nhân viên 805 (@Liiim018) để thanh toán"
+            },
+            {
+              "run": "R162",
+              "ten": "Kiểm tra lại GCash và video quảng cáo mới"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "7",
+      "ma_cu": "RH",
+      "ten": "Render, hạ tầng, UptimeRobot",
+      "tu_khoa": [
+        "Render",
+        "service",
+        "deploy",
+        "24/24",
+        "hết giờ free",
+        "UptimeRobot",
+        "Google Cloud",
+        "RAM"
+      ],
+      "file_chinh": [
+        "render_monitor.py",
+        "uptime_report.py",
+        "create_render_service.py",
+        "chuyen_render_service.py",
+        "quan_ly_render_nhieu_gmail.py",
+        "canh_bao_service_render.py",
+        "setup_uptimerobot_monitor.py",
+        "render.yaml"
+      ],
+      "tong_nhiem_vu": 16,
+      "con": [
+        {
+          "so": "7.1",
+          "ten": "Render: deploy & quản lý service",
+          "nhiem_vu": [
+            {
+              "run": "R085",
+              "ten": "Triển khai bot ca làm việc lên Render"
+            },
+            {
+              "run": "R114",
+              "ten": "Chia Render theo nhiều Gmail, mỗi Gmail một service"
+            },
+            {
+              "run": "R125",
+              "ten": "Lập phương án chia Render mỗi service một Gmail"
+            },
+            {
+              "run": "R129",
+              "ten": "Chuyển service Render quá tải sang tài khoản còn 7"
+            },
+            {
+              "run": "R133",
+              "ten": "Kiểm tra Render đang chạy và ước tính ngày dùng 24/24"
+            }
+          ]
+        },
+        {
+          "so": "7.2",
+          "ten": "Render: API key & tài khoản Gmail",
+          "nhiem_vu": [
+            {
+              "run": "R111",
+              "ten": "Kiểm tra Gmail ady992540 tìm thông báo từ Render"
+            },
+            {
+              "run": "R115",
+              "ten": "Chuẩn bị lưu API key Render theo Gmail và báo cáo"
+            },
+            {
+              "run": "R116",
+              "ten": "Tạo Google Sheet riêng tư để điền API key Render"
+            },
+            {
+              "run": "R120",
+              "ten": "Nhập API key Render từ Google Sheet và cập nhật báo cáo"
+            },
+            {
+              "run": "R130",
+              "ten": "Mở Chrome profile henry.dito để lấy API key Render"
+            }
+          ]
+        },
+        {
+          "so": "7.3",
+          "ten": "UptimeRobot & giám sát",
+          "nhiem_vu": [
+            {
+              "run": "R042",
+              "ten": "Cập nhật giám sát UptimeRobot và quy trình sự cố"
+            },
+            {
+              "run": "R134",
+              "ten": "Kiểm tra API key UptimeRobot cho toàn bộ tài khoản"
+            }
+          ]
+        },
+        {
+          "so": "7.4",
+          "ten": "Tư vấn hạ tầng, thay thế, tối ưu RAM",
+          "nhiem_vu": [
+            {
+              "run": "R112",
+              "ten": "Tư vấn chạy bot Render 24/24 không bị hết giờ free"
+            },
+            {
+              "run": "R136",
+              "ten": "Tư vấn nền tảng miễn phí thay Render tốc độ nhanh"
+            },
+            {
+              "run": "R139",
+              "ten": "Đánh giá chuyển lenca-available sang Google Cloud"
+            },
+            {
+              "run": "R141",
+              "ten": "Tối ưu RAM lenca-available-bot để giữ Render Singapore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "8",
+      "ma_cu": "FB",
+      "ten": "Facebook, quảng cáo, tăng like",
+      "tu_khoa": [
+        "Facebook",
+        "fanpage",
+        "page",
+        "Đào Clark",
+        "Bowl4Love",
+        "Feeding Hope",
+        "quảng cáo",
+        "Meta Ads",
+        "tăng like",
+        "Messenger"
+      ],
+      "file_chinh": [
+        "tai_khoan_mang_xa_hoi.py",
+        "check_fb_alive.py",
+        "download_fb_reels.py",
+        "bao_cao_facebook_bowl4love.py",
+        "bao_cao_quyen_gop_bowl4love.py",
+        "_chrome_dump.py",
+        "brand_variants.py",
+        "brand_video.py"
+      ],
+      "tong_nhiem_vu": 6,
+      "con": [
+        {
+          "so": "8.1",
+          "ten": "Fanpage & tài khoản Facebook",
+          "nhiem_vu": [
+            {
+              "run": "R004",
+              "ten": "Gắn fanpage Đào Clark vào đúng tài khoản trong Facebook"
+            },
+            {
+              "run": "R009",
+              "ten": "Sửa hiển thị page Đào Clark + nâng cấp checklist"
+            },
+            {
+              "run": "R178",
+              "ten": "Rà soát cấu hình quảng bá thước phim Messenger"
+            }
+          ]
+        },
+        {
+          "so": "8.2",
+          "ten": "Tăng like / follow",
+          "nhiem_vu": [
+            {
+              "run": "R155",
+              "ten": "Tăng Like + Follow cho Page Feeding Hope (JAP 736)"
+            },
+            {
+              "run": "R185",
+              "ten": "Tăng 3.000 follow cho Page Feeding Hope (JAP 736)"
+            }
+          ]
+        },
+        {
+          "so": "8.3",
+          "ten": "Tư vấn quảng cáo",
+          "nhiem_vu": [
+            {
+              "run": "R097",
+              "ten": "Tư vấn quảng cáo X so với Facebook"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "9",
+      "ma_cu": "ND",
+      "ten": "Nội dung, ảnh, video, truyện, thiện nguyện",
+      "tu_khoa": [
+        "tạo ảnh",
+        "poster",
+        "video",
+        "GIF",
+        "MP4",
+        "truyện",
+        "Kinh Thánh",
+        "câu từ thiện",
+        "logo",
+        "QR GCash",
+        "đăng Facebook"
+      ],
+      "file_chinh": [
+        "tao_chu_fb.py",
+        "tao_poster_chu_to.py",
+        "tao_poster_uy_ho_gcash.py",
+        "tao_anh_theo_ma.py",
+        "tao_hinh_dong_poster.py",
+        "tao_50_cau_tu_thien.py",
+        "tao_ban_in_kinh_thanh.py",
+        "brand_video.py",
+        "tao_link_qr_gcash_cong_khai.py",
+        "tao_trang_quyen_gop.py"
+      ],
+      "tong_nhiem_vu": 22,
+      "con": [
+        {
+          "so": "9.1",
+          "ten": "Lấy dữ liệu & phân tích nội dung Facebook",
+          "nhiem_vu": [
+            {
+              "run": "R149",
+              "ten": "Lấy toàn bộ bài đăng, ảnh, video trang Facebook Bowl4Love"
+            },
+            {
+              "run": "R150",
+              "ten": "Phân tích bảng quyên góp và tạo báo cáo đăng Facebook"
+            },
+            {
+              "run": "R194",
+              "ten": "Tải toàn bộ ảnh và video fanpage Spotlight Humanity"
+            }
+          ]
+        },
+        {
+          "so": "9.2",
+          "ten": "Logo & thương hiệu",
+          "nhiem_vu": [
+            {
+              "run": "R151",
+              "ten": "Thiết kế lại logo Bowl4Love chuyên nghiệp (tiếng Anh)"
+            }
+          ]
+        },
+        {
+          "so": "9.3",
+          "ten": "Truyện & câu Kinh Thánh",
+          "nhiem_vu": [
+            {
+              "run": "R152",
+              "ten": "Tạo danh sách 50 câu lời Chúa về từ thiện bằng 5 ngôn ngữ"
+            },
+            {
+              "run": "R154",
+              "ten": "Tạo bản in 50 câu từ thiện bằng Kinh Thánh gốc Anh"
+            },
+            {
+              "run": "R164",
+              "ten": "Tạo ảnh Facebook 50 câu Kinh Thánh về từ thiện"
+            },
+            {
+              "run": "R165",
+              "ten": "Viết truyện thiếu nhi cảm động về Luca 6:38"
+            },
+            {
+              "run": "R166",
+              "ten": "Viết truyện ngắn tiếng Tagalog cảm động cho trẻ em"
+            },
+            {
+              "run": "R168",
+              "ten": "Vẽ ảnh minh họa truyện Ang Baon ni Maya cho trẻ em"
+            }
+          ]
+        },
+        {
+          "so": "9.4",
+          "ten": "Poster, ảnh, ảnh động, video",
+          "nhiem_vu": [
+            {
+              "run": "R169",
+              "ten": "Tạo bộ ảnh câu 2 (Công vụ 20:35) theme EQVN neon"
+            },
+            {
+              "run": "R170",
+              "ten": "Tạo poster ủng hộ GCash có QR chuyên nghiệp cảm động"
+            },
+            {
+              "run": "R171",
+              "ten": "Làm lại bộ poster chữ lớn cho người lớn tuổi dễ đọc"
+            },
+            {
+              "run": "R172",
+              "ten": "Làm ảnh động MP4 và GIF cho bộ 2 poster chữ lớn"
+            },
+            {
+              "run": "R173",
+              "ten": "Làm bộ nội dung câu 4 Ma-thi-ơ 25:35 theme EQVN"
+            },
+            {
+              "run": "R174",
+              "ten": "Làm bộ chữ lớn và video động cho câu 4 Ma-thi-ơ 25:35"
+            },
+            {
+              "run": "R190",
+              "ten": "Trò chơi tạo ảnh minh họa nhiều tiền"
+            },
+            {
+              "run": "R217",
+              "ten": "Kiểm tra 3 ảnh Logo - Avatar - Đào Pasay và tạo video ảnh động"
+            }
+          ]
+        },
+        {
+          "so": "9.5",
+          "ten": "Công cụ, website thiện nguyện & QR GCash",
+          "nhiem_vu": [
+            {
+              "run": "R153",
+              "ten": "Tạo website báo cáo quyên góp công khai trên Render"
+            },
+            {
+              "run": "R167",
+              "ten": "Tạo công cụ định dạng chữ đăng Facebook"
+            },
+            {
+              "run": "R181",
+              "ten": "Tối ưu tin nhắn tự động gửi QR GCash cho người ủng hộ"
+            },
+            {
+              "run": "R183",
+              "ten": "Rà soát lời chào và ảnh QR trước khi đăng"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "10",
+      "ma_cu": "PT",
+      "ten": "Phân tích, tư vấn, nghiên cứu",
+      "tu_khoa": [
+        "phân tích",
+        "so sánh",
+        "đánh giá",
+        "tư vấn",
+        "xếp hạng",
+        "khảo sát",
+        "100 API",
+        "video",
+        "kênh"
+      ],
+      "file_chinh": [
+        "sheet_reports.py",
+        "PHAN_TICH_DOI_AGENT_OPC.md",
+        "THIET_KE_LAI_QUY_TRINH.md"
+      ],
+      "tong_nhiem_vu": 22,
+      "con": [
+        {
+          "so": "10.1",
+          "ten": "Phân tích hệ thống, code, API",
+          "nhiem_vu": [
+            {
+              "run": "R026",
+              "ten": "Phân tích trang Delta theo khung tương tự quá khứ"
+            },
+            {
+              "run": "R031",
+              "ten": "So sánh Delta với stack hiện tại (code + AI + Zed)"
+            },
+            {
+              "run": "R054",
+              "ten": "100 Google API áp dụng cho dự án"
+            },
+            {
+              "run": "R055",
+              "ten": "Xuất báo cáo 100 Google API"
+            },
+            {
+              "run": "R057",
+              "ten": "Báo cáo 100 API Telegram áp dụng cho dự án"
+            },
+            {
+              "run": "R058",
+              "ten": "Báo cáo 100 API Facebook áp dụng cho dự án"
+            }
+          ]
+        },
+        {
+          "so": "10.2",
+          "ten": "Tư vấn kinh doanh & ý tưởng",
+          "nhiem_vu": [
+            {
+              "run": "R032",
+              "ten": "Sắp xếp ưu tiên 6 ý tưởng kinh doanh"
+            },
+            {
+              "run": "R035",
+              "ten": "Phân tích bảng 21 cách và xếp ưu tiên"
+            }
+          ]
+        },
+        {
+          "so": "10.3",
+          "ten": "Phân tích video / ảnh",
+          "nhiem_vu": [
+            {
+              "run": "R060",
+              "ten": "Phân tích nội dung video YouTube n3WvbXM8wL8"
+            },
+            {
+              "run": "R061",
+              "ten": "Phân tích ảnh tin nhắn trong video n3WvbXM8wL8"
+            },
+            {
+              "run": "R163",
+              "ten": "Phân tích video 1CSGMYgNAU và Page Feeding Hope"
+            },
+            {
+              "run": "R206",
+              "ten": "Phân tích mẫu ảnh chuyển khoản VCB Digibank để số hóa"
+            },
+            {
+              "run": "R207",
+              "ten": "Mở rộng mẫu HTML chuyển khoản cho 4 ngân hàng bằng bảng màu"
+            },
+            {
+              "run": "R209",
+              "ten": "Đối chiếu màu thương hiệu MB, Techcombank, ACB từ logo gốc"
+            }
+          ]
+        },
+        {
+          "so": "10.4",
+          "ten": "Thị trường kiều bào & quảng cáo từ thiện",
+          "tong_nhiem_vu": 8,
+          "con": [
+            {
+              "so": "10.4.1",
+              "ten": "Thị trường kiều bào & khu vực",
+              "nhiem_vu": [
+                {
+                  "run": "R156",
+                  "ten": "Tra cứu nơi kiều bào Philipin Công giáo đông và số lượng"
+                },
+                {
+                  "run": "R157",
+                  "ten": "Xếp hạng nơi kiều bào Philipin ủng hộ quảng cáo từ thiện"
+                },
+                {
+                  "run": "R175",
+                  "ten": "Chọn tỉnh thành kiều bào dễ ủng hộ cho quảng cáo"
+                }
+              ]
+            },
+            {
+              "so": "10.4.2",
+              "ten": "Đánh giá kênh & nội dung quảng cáo",
+              "nhiem_vu": [
+                {
+                  "run": "R159",
+                  "ten": "Kiểm tra video từ thiện mới + tư vấn follow + phương án"
+                },
+                {
+                  "run": "R158",
+                  "ten": "Đánh giá Page + video quảng cáo thiện nguyện Feeding Hope"
+                },
+                {
+                  "run": "R160",
+                  "ten": "Kiểm tra nội dung Facebook thu hút kiều bào"
+                },
+                {
+                  "run": "R161",
+                  "ten": "Kiểm tra kỹ lại Page Feeding Hope Christ in Action"
+                }
+              ]
+            },
+            {
+              "so": "10.4.3",
+              "ten": "Quảng cáo Meta Ads",
+              "nhiem_vu": [
+                {
+                  "run": "R176",
+                  "ten": "Đánh giá đối tượng Meta Ads Los Angeles cho kiều bào"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "11",
+      "ma_cu": "DA",
+      "ten": "Đội agent, tự động hóa, quy trình",
+      "tu_khoa": [
+        "agent",
+        "đội agent",
+        "OPC",
+        "quy trình",
+        "hẹn giờ",
+        "Task Scheduler",
+        "nhắc việc",
+        "RACI"
+      ],
+      "file_chinh": [
+        "doi_agent.py",
+        "doi_agent_config.json",
+        "doi_agent_web.py",
+        "doi_agent_state.json",
+        "setup_daily_task.ps1",
+        "setup_weekly_task.ps1"
+      ],
+      "tong_nhiem_vu": 5,
+      "con": [
+        {
+          "so": "11.1",
+          "ten": "Thiết kế quy trình",
+          "nhiem_vu": [
+            {
+              "run": "R039",
+              "ten": "Thiết kế lại quy trình theo tài liệu Drive"
+            },
+            {
+              "run": "R043",
+              "ten": "Cập nhật workbook Team Việt vào quy trình"
+            }
+          ]
+        },
+        {
+          "so": "11.2",
+          "ten": "Đội agent",
+          "nhiem_vu": [
+            {
+              "run": "R179",
+              "ten": "Phân tích giao diện Đội agent OPC và lập kế hoạch"
+            },
+            {
+              "run": "R182",
+              "ten": "Hướng dẫn cách dùng tài liệu và Đội agent OPC"
+            },
+            {
+              "run": "R186",
+              "ten": "Dựng thử Đội agent GĐ 1 (MVP): 1 agent, 3 việc hẹn giờ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "so": "12",
+      "ma_cu": "BH",
+      "ten": "Bảo mật, GitHub, backup",
+      "tu_khoa": [
+        "GitHub",
+        "commit",
+        "push",
+        "backup",
+        "ZIP mã hóa",
+        "secrets",
+        "mật khẩu",
+        "token"
+      ],
+      "file_chinh": [
+        "auto_github.py",
+        "setup_github_remote.py",
+        "github_tokens.py",
+        "secrets_manager.py",
+        "backup_secrets.py",
+        ".gitignore"
+      ],
+      "tong_nhiem_vu": 3,
+      "con": [
+        {
+          "so": "12.1",
+          "ten": "GitHub",
+          "nhiem_vu": [
+            {
+              "run": "R028",
+              "ten": "Đồng bộ code lên GitHub"
+            },
+            {
+              "run": "R030",
+              "ten": "Quy trình đồng bộ GitHub và backup (làm lại)"
+            }
+          ]
+        },
+        {
+          "so": "12.2",
+          "ten": "Backup & bí mật",
+          "nhiem_vu": [
+            {
+              "run": "R029",
+              "ten": "Đóng gói bí mật thành ZIP mã hóa"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "thong_ke": {
+    "nhom_cap_1": 12,
+    "nhom_la": 59,
+    "nhiem_vu": 225,
+    "cap_toi_da": 3
+  },
+  "tu_khoa_nhanh": [
+    {
+      "khoa": "CHECKLIST",
+      "nhom": [
+        "1"
+      ],
+      "mo_ta": "Hệ thống checklist & chỉ mục",
+      "nhan_dien": "checklist, tiến độ, tiếng Việt, màu, ô trống, chỉ mục"
+    },
+    {
+      "khoa": "BÁO CÁO",
+      "nhom": [
+        "2"
+      ],
+      "mo_ta": "Báo cáo, Google Sheet, Drive, Dashboard",
+      "nhan_dien": "báo cáo, tổng hợp, dashboard, biểu đồ, Google Sheet, Drive, chia sẻ quyền"
+    },
+    {
+      "khoa": "GOOGLE",
+      "nhom": [
+        "3"
+      ],
+      "mo_ta": "Google, Gmail, YouTube, Chrome profile",
+      "nhan_dien": "Gmail, YouTube, Drive, profile Chrome, Google Cloud, API key"
+    },
+    {
+      "khoa": "TELEGRAM",
+      "nhom": [
+        "4"
+      ],
+      "mo_ta": "Telegram & bot ca làm việc",
+      "nhan_dien": "Telegram, session, bot, tin nhắn, kênh, username, ca 24/7"
+    },
+    {
+      "khoa": "NHÂN SỰ",
+      "nhom": [
+        "5"
+      ],
+      "mo_ta": "Nhân sự, nhân viên, ca, form, khách",
+      "nhan_dien": "nhân viên, mã 806, lên ca, đi khách, form, SERVICE LIST, available, tra cứu khách"
+    },
+    {
+      "khoa": "TÀI CHÍNH",
+      "nhom": [
+        "6"
+      ],
+      "mo_ta": "Tài chính, DeepSeek, JAP, USDT",
+      "nhan_dien": "chi phí DeepSeek, API key, hóa đơn, JAP, tăng like, nạp USD, USDT, GCash, commission, kế toán, đối soát"
+    },
+    {
+      "khoa": "RENDER",
+      "nhom": [
+        "7"
+      ],
+      "mo_ta": "Render, hạ tầng, UptimeRobot",
+      "nhan_dien": "Render, service, deploy, 24/24, hết giờ free, UptimeRobot, RAM"
+    },
+    {
+      "khoa": "FACEBOOK",
+      "nhom": [
+        "8"
+      ],
+      "mo_ta": "Facebook, quảng cáo, tăng like",
+      "nhan_dien": "Facebook, fanpage, page, Đào Clark, Bowl4Love, Feeding Hope, quảng cáo, Meta Ads, tăng like, Messenger"
+    },
+    {
+      "khoa": "NỘI DUNG",
+      "nhom": [
+        "9",
+        "10"
+      ],
+      "mo_ta": "Nội dung, ảnh, video, truyện, thiện nguyện + Phân tích, tư vấn, nghiên cứu",
+      "nhan_dien": "tạo ảnh, poster, video, GIF, MP4, truyện, Kinh Thánh, câu từ thiện, logo, QR GCash, đăng Facebook, phân tích, so sánh, đánh giá, tư vấn, xếp hạng, khảo sát, 100 API"
+    },
+    {
+      "khoa": "AGENT",
+      "nhom": [
+        "11",
+        "12"
+      ],
+      "mo_ta": "Đội agent, tự động hóa, quy trình + Bảo mật, GitHub, backup",
+      "nhan_dien": "agent, đội agent, OPC, quy trình, hẹn giờ, Task Scheduler, nhắc việc, RACI, GitHub, commit, push, backup, ZIP mã hóa, secrets, mật khẩu, token"
+    }
+  ],
+  "checklist_url": "https://docs.google.com/spreadsheets/d/16f2YkMYdG-_fwVcGp9plTRPNlGRvDIp-oTAf_nuoao4/edit?usp=drivesdk",
+  "website": {
+    "tieu_de": "Tra cứu phân loại chức năng",
+    "nguon": "chuc_nang.json + TU_KHOA_TRA_CUU.md"
+  }
+}
