@@ -1,9 +1,9 @@
 {
-  "phien_ban": 30,
+  "phien_ban": 31,
   "ngay_cap_nhat": "17/12/2026",
   "he_phan_loai": "Thập phân nhiều cấp: 1 → 1.1 → 1.1.1…; mỗi cấp tối đa 10 nhóm con.",
   "nguon": "Google Sheet Checklist Tiến Độ Công Việc R001–R192",
-  "ghi_chu": "12 nhóm cấp 1, 59 nhóm lá, tối đa 3 cấp, tổng 225 nhiệm vụ.",
+  "ghi_chu": "12 nhóm cấp 1, 59 nhóm lá, tối đa 3 cấp, tổng 226 nhiệm vụ.",
   "nhom": [
     {
       "so": "1",
@@ -26,7 +26,7 @@
         "sua_dau_checklist.py",
         "CHUC_NANG_INDEX.md"
       ],
-      "tong_nhiem_vu": 26,
+      "tong_nhiem_vu": 27,
       "con": [
         {
           "so": "1.1",
@@ -167,6 +167,10 @@
             {
               "run": "R229",
               "ten": "Tạo bộ 10 từ khóa tra cứu nhanh tránh đọc lịch sử chat"
+            },
+            {
+              "run": "R230",
+              "ten": "Tạo website tra cứu phân loại chức năng trên Render"
             }
           ]
         },
@@ -1621,7 +1625,7 @@
   "thong_ke": {
     "nhom_cap_1": 12,
     "nhom_la": 59,
-    "nhiem_vu": 225,
+    "nhiem_vu": 226,
     "cap_toi_da": 3
   },
   "tu_khoa_nhanh": [
