@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Website tra cứu phân loại chức năng: 12 nhóm cấp 1, 10 từ khóa tìm kiếm nhanh, toàn bộ nhiệm vụ theo mã R.">
+  <title>Tra cứu phân loại chức năng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">🔵 CHỈ MỤC CHỨC NĂNG</div>
+      <h1>📚 Tra cứu phân loại chức năng</h1>
+      <p class="subtitle">12 nhóm cấp 1 · 10 từ khóa tra cứu nhanh · tra cứu bất cứ lúc nào</p>
+      <div class="stats" id="stats" aria-label="Thống kê phân loại"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="search-panel" aria-label="Tìm kiếm và lọc">
+      <label for="search" class="search-label">🔎 Tìm theo từ khóa, tên nhóm, mã R hoặc tên file</label>
+      <div class="search-row">
+        <input id="search" type="search" placeholder="Ví dụ: telegram, báo cáo, R229, nhân sự, render..." autocomplete="off" spellcheck="false">
+        <button id="clearBtn" class="btn ghost" type="button">Xóa</button>
+      </div>
+      <div class="chips" id="chips" aria-label="10 từ khóa tra cứu nhanh"></div>
+      <div class="meta" id="resultMeta" role="status" aria-live="polite">Đang tải dữ liệu...</div>
+    </section>
+
+    <section id="groups" class="groups" aria-live="polite"></section>
+    <section id="noResult" class="empty hidden">😕 Không tìm thấy nội dung phù hợp. Thử từ khóa khác hoặc xóa bộ lọc.</section>
+
+    <footer class="foot">
+      <p>🟤 Nguồn dữ liệu: <code>chuc_nang.json</code> · <code>CHUC_NANG_INDEX.md</code> · <code>TU_KHOA_TRA_CUU.md</code></p>
+      <p class="foot-actions">
+        <button id="printBtn" class="btn ghost" type="button">🖨️ In trang</button>
+        <a id="checklistLink" class="btn ghost" href="#" target="_blank" rel="noopener">📄 Mở Checklist Google Sheet</a>
+      </p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
